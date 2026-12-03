@@ -192,7 +192,7 @@
       "footer.privacy": "Privacy Policy",
       "footer.contact": "Contact us",
       "footer.connect": "Connect",
-      "footer.rights": "© 2026 Growth Trainer. All rights reserved.",
+      "footer.rights": "© 2026 Growth Trainer, operated by Cristian Ocejo Garcia. All rights reserved.",
       "footer.tagline": "Made for personal trainers who care about results.",
 
       "schema.orgDesc": "Growth Trainer is the all-in-one mobile app for personal trainers to set training and nutrition plans, manage clients, and track fitness progress.",
@@ -317,7 +317,7 @@
       "footer.privacy": "Política de privacidad",
       "footer.contact": "Contáctanos",
       "footer.connect": "Conecta",
-      "footer.rights": "© 2026 Growth Trainer. Todos los derechos reservados.",
+      "footer.rights": "© 2026 Growth Trainer, operado por Cristian Ocejo Garcia. Todos los derechos reservados.",
       "footer.tagline": "Hecha para entrenadores personales que cuidan los resultados.",
 
       "schema.orgDesc": "Growth Trainer es la app móvil todo-en-uno para que entrenadores personales asignen planes de entrenamiento y nutrición, gestionen clientes y sigan el progreso.",
